@@ -1,0 +1,14 @@
+C:\paradaya\fizzbuzz\bin\Debug\net10.0\fizzbuzz.exe
+C:\paradaya\fizzbuzz\bin\Debug\net10.0\fizzbuzz.deps.json
+C:\paradaya\fizzbuzz\bin\Debug\net10.0\fizzbuzz.runtimeconfig.json
+C:\paradaya\fizzbuzz\bin\Debug\net10.0\fizzbuzz.dll
+C:\paradaya\fizzbuzz\bin\Debug\net10.0\fizzbuzz.pdb
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.GeneratedMSBuildEditorConfig.editorconfig
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.AssemblyInfoInputs.cache
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.AssemblyInfo.cs
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.csproj.CoreCompileInputs.cache
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.dll
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\refint\fizzbuzz.dll
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.pdb
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\fizzbuzz.genruntimeconfig.cache
+C:\paradaya\fizzbuzz\obj\Debug\net10.0\ref\fizzbuzz.dll
